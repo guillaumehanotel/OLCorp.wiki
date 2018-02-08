@@ -1,7 +1,9 @@
 <p align="center">
   <img src="https://github.com/guillaumehanotel/OLCorp/blob/master/schemas/schema_reseau.png" alt="schema_infra">
-</p>
+</p>  
+
 L'infrastructure que nous utiliserons pour le projet repose sur une dualité :  
+
 
 * Contrôleur de domaine
 * Contrôleur de domaine Read Only (RODC)
@@ -63,7 +65,9 @@ Comptes et mots de passe :
 
 
 ## Attribution des ip clients via DHCP
-
+Les clients qui se connectent à l'application Java hébergée sur le serveur se verront attribuer une adresse ip de façon dynamique via le protocole DHCP.  
+La plage d'adresses ip est la suivante : 
+* 192.168.2.50 - 192.168.2.100 
 
 
 
