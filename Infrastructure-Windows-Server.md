@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/guillaumehanotel/OLCorp/blob/master/schemas/schema_reseau.png" alt="schema_infra">
+  <img src="https://github.com/guillaumehanotel/OLCorp/blob/master/Etape1/schemas/schema_reseau.png" alt="schema_reseau">
 </p>  
 
 L'infrastructure que nous utiliserons pour le projet repose sur une dualité :  
