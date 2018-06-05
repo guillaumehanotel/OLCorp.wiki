@@ -15,14 +15,13 @@ You can create, modify and delete an entity according to its membership in anoth
 |/organizationunits|POST|Create Organization Unit|								
 |/organizationunits/:id|PUT|Modify Organization Unit|	
 |/organizationunits/:id|DELETE|Delete Organization Unit|
-|/organizationunits/:id/groups|POST|Create a group by choosing its Organization Unit|
+|/groups/organizationunits/:id|POST|Create a group by choosing its Organization Unit|
 |/groups/:id|PUT|Modify a group|
 |/groups/:id|DELETE|Delete a group|
-|/organizationunits/:id/groups/:id/users|POST|Create a user by choosing its group and Organization Unit|
+|/users/groups/:id/organizationunits/:id|POST|Create a user by choosing its group and Organization Unit|
 |/users/:id|PUT|Modify a user|
 |/users/:id |DELETE|Delete a user|
-|/groups/:id/users/id|PUT|Add an existing user to a group
-|/groups/:id/users/id|DELETE|Remove an existing user from a group
+
 
 
 
